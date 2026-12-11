@@ -1,0 +1,58 @@
+.app-main {
+  min-height: calc(100vh - 78px);
+  padding: 42px clamp(20px, 5vw, 76px) 70px;
+  background:
+    radial-gradient(circle at 82% 18%, rgba(217, 41, 47, .09), transparent 24rem),
+    #090909;
+}
+
+.primary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 4px;
+  background: var(--red);
+  color: white;
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 180ms ease;
+}
+
+.primary-button:hover { background: #ef343a; transform: translateY(-2px); }
+.primary-button:disabled { opacity: .65; cursor: wait; }
+
+.eyebrow {
+  margin: 0 0 14px;
+  color: var(--red);
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.status-message { color: var(--muted); text-align: center; padding: 60px 20px; }
+.error-state, .empty-state {
+  width: min(520px, 100%);
+  margin: 60px auto;
+  padding: 38px;
+  border: 1px solid #292929;
+  border-radius: 12px;
+  background: #111;
+  text-align: center;
+}
+.error-state button {
+  margin-top: 18px;
+  padding: 10px 18px;
+  border: 1px solid #555;
+  border-radius: 6px;
+  background: transparent;
+  color: white;
+}
+.empty-state span { display: block; color: var(--red); font-size: 42px; }
+.empty-state h2 { margin: 16px 0 8px; }
+.empty-state p { color: var(--muted); }

@@ -1,0 +1,25 @@
+.navbar {
+  height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 clamp(20px, 5vw, 76px);
+  border-bottom: 1px solid #242424;
+  background: rgba(9, 9, 9, .96);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 900; letter-spacing: 1.5px; }
+.brand img { width: 68px; height: 48px; object-fit: contain; }
+.navbar nav { display: flex; align-items: center; gap: clamp(12px, 2.5vw, 34px); }
+.navbar nav a { color: #aaa; text-decoration: none; font-size: 14px; font-weight: 700; }
+.navbar nav a.active { color: white; }
+.navbar nav a.active::after { content: ''; display: block; width: 18px; height: 2px; margin: 5px auto -7px; background: var(--red); }
+.navbar nav b { display: inline-grid; place-items: center; min-width: 20px; height: 20px; margin-left: 4px; border-radius: 10px; background: var(--red); color: white; font-size: 11px; }
+.navbar nav .nav-add { padding: 10px 16px; border: 1px solid #4a4a4a; border-radius: 5px; color: white; }
+@media (max-width: 720px) {
+  .navbar { height: auto; min-height: 70px; align-items: flex-start; flex-direction: column; gap: 10px; padding-block: 12px; }
+  .navbar nav { width: 100%; justify-content: space-between; gap: 8px; overflow-x: auto; }
+  .navbar nav a { white-space: nowrap; }
+}

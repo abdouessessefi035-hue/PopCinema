@@ -1,0 +1,10 @@
+.home-page { min-height: calc(100vh - 190px); display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; position: relative; overflow: hidden; }
+.home-content { max-width: 660px; position: relative; z-index: 2; }
+.home-content h1 { max-width: 620px; margin: 0; font-size: clamp(48px, 7vw, 88px); line-height: .95; letter-spacing: -2px; text-transform: uppercase; }
+.home-content h1 span { color: var(--red); }
+.home-description { max-width: 520px; margin: 28px 0 32px; color: #aaa; line-height: 1.8; }
+.home-content .primary-button b { font-size: 20px; }
+.home-art { height: 520px; position: relative; display: grid; place-items: center; }
+.logo-badge { width: min(440px, 100%); aspect-ratio: 1; overflow: hidden; border: 10px solid #f8f3ed; border-radius: 50%; background: var(--red); box-shadow: 0 28px 70px rgba(217, 41, 47, .22); transform: rotate(-3deg); }
+.logo-badge img { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 900px) { .home-page { grid-template-columns: 1fr; } .home-art { position: absolute; right: -170px; opacity: .25; } .home-content { max-width: 580px; } }
